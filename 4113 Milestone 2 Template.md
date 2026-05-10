@@ -68,6 +68,19 @@ Screenshot (showing the interface/output):
 ### Diary Entries
 
 ------------------------------------------------------------------------------------------------------------------------------
+Diary Entry 1
 
-test
+For Milestone 2, I began by reviewing the requirements for the CityRide Lite program. I focused on understanding what needed to be included in the design, specifically the requirements for creating algorithm diagrams and researching existing programs that solve similar problems.
+
+Diary Entry 2
+
+I researched NCTX Buses/Nottingham City Transport's public transport journeys, fares, tickets, and passenger journey information. From this research, I learned that a viable transport app needs to display clear journey and fare information to users. NCTX provides features such as journey planning, fare information, tickets.
+
+Diary Entry 3
+
+After completing my research, I began designing the algorithms for CityRide Lite. I created flowchart-style designs for the system's main components. The main menu algorithm shows how the program will continue running until the user chooses to exit. The trip addition algorithm shows how the program collects and validates user input before saving the trip.
+I also designed a separate fare calculation algorithm because its one of the most important parts of the program. This algorithm shows how the system calculates zone, finds the base fare, apply passenger discounts.
+
+Diary Entry 4
+At the end of Milestone 2, I updated my Gantt chart to show the work completed during the research and design phase. I included tasks such as reviewing the task brief, researching NCTX, creating algorithm diagrams, writing diary entries, and preparing submissions.
 ------------------------------------------------------------------------------------------------------------------------------
